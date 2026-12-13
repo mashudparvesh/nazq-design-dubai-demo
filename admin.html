@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard | Nazq Design</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-slate-100 text-slate-900 min-h-screen" style="font-family: Inter, sans-serif;">
+
+  <!-- Login Gate -->
+  <div id="admin-login" class="min-h-screen flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl shadow-xl p-8 max-w-md w-full space-y-5 border border-slate-200">
+      <h1 class="text-2xl font-bold">Owner Admin Dashboard</h1>
+      <p class="text-sm text-slate-500">Edit all website text, photos, services, blog posts, and view incoming leads. <br><span class="font-semibold text-amber-700">Demo Password: demo1234</span></p>
+      <input id="admin-pass" type="password" placeholder="Enter password (demo1234)" class="w-full px-4 py-3 rounded-xl border border-slate-300" />
+      <button id="login-btn" class="w-full bg-slate-900 hover:bg-slate-800 text-white font-semibold py-3 rounded-xl">Sign In</button>
+      <p id="login-err" class="hidden text-xs text-red-600 font-medium">Incorrect password. Try: demo1234</p>
+      <a href="index.html" class="block text-center text-sm text-slate-500 hover:underline">&larr; Back to Website</a>
+    </div>
+  </div>
+
+  <!-- Dashboard -->
+  <div id="admin-panel" class="hidden max-w-6xl mx-auto p-4 sm:p-8 space-y-8">
+    <div class="flex flex-wrap items-center justify-between gap-4 bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+      <div>
+        <h1 class="text-xl font-bold">Website CMS &amp; Lead Manager</h1>
+        <p class="text-xs text-slate-500">Changes save live and update your website immediately.</p>
+      </div>
+      <div class="flex gap-3">
+        <a href="index.html" class="bg-amber-600 hover:bg-amber-500 text-white text-sm font-semibold px-4 py-2 rounded-xl">View Live Site &rarr;</a>
+        <button id="reset-cfg-btn" class="bg-slate-200 hover:bg-slate-300 text-slate-800 text-sm font-semibold px-4 py-2 rounded-xl">Reset Defaults</button>
+      </div>
+    </div>
+
+    <!-- Brand & Photos Editor -->
+    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 space-y-5">
+      <h2 class="font-bold text-lg border-b pb-2">1. Edit Brand Text &amp; Photos (URL or Upload)</h2>
+      <div class="grid sm:grid-cols-2 gap-4">
+        <div><label class="text-xs font-semibold text-slate-600">Business Name</label><input id="ed-name" class="w-full mt-1 px-3 py-2 border rounded-lg" /></div>
+        <div><label class="text-xs font-semibold text-slate-600">Tagline</label><input id="ed-tagline" class="w-full mt-1 px-3 py-2 border rounded-lg" /></div>
+        <div><label class="text-xs font-semibold text-slate-600">Phone</label><input id="ed-phone" class="w-full mt-1 px-3 py-2 border rounded-lg" /></div>
+        <div><label class="text-xs font-semibold text-slate-600">Address</label><input id="ed-address" class="w-full mt-1 px-3 py-2 border rounded-lg" /></div>
+        <div class="sm:col-span-2"><label class="text-xs font-semibold text-slate-600">Hero Headline</label><input id="ed-hero-h" class="w-full mt-1 px-3 py-2 border rounded-lg" /></div>
+        <div class="sm:col-span-2"><label class="text-xs font-semibold text-slate-600">Hero Subtext</label><textarea id="ed-hero-p" rows="2" class="w-full mt-1 px-3 py-2 border rounded-lg"></textarea></div>
+        <div>
+          <label class="text-xs font-semibold text-slate-600">Hero Photo URL (or Upload below)</label>
+          <input id="ed-hero-img" class="w-full mt-1 px-3 py-2 border rounded-lg text-xs" />
+          <input type="file" accept="image/*" data-upload-target="ed-hero-img" class="mt-1 text-xs" />
+        </div>
+        <div>
+          <label class="text-xs font-semibold text-slate-600">About Photo URL (or Upload below)</label>
+          <input id="ed-about-img" class="w-full mt-1 px-3 py-2 border rounded-lg text-xs" />
+          <input type="file" accept="image/*" data-upload-target="ed-about-img" class="mt-1 text-xs" />
+        </div>
+        <div class="sm:col-span-2"><label class="text-xs font-semibold text-slate-600">About Headline</label><input id="ed-about-h" class="w-full mt-1 px-3 py-2 border rounded-lg" /></div>
+        <div class="sm:col-span-2"><label class="text-xs font-semibold text-slate-600">About Description</label><textarea id="ed-about-p" rows="2" class="w-full mt-1 px-3 py-2 border rounded-lg"></textarea></div>
+      </div>
+
+      <h2 class="font-bold text-lg border-b pb-2 pt-4">2. Edit Services, Portfolio Photos &amp; Blog (JSON / Quick Editor)</h2>
+      <div id="ed-services-list" class="space-y-2"></div>
+      <div id="ed-gallery-list" class="grid sm:grid-cols-2 gap-3 pt-2"></div>
+
+      <button id="save-cfg-btn" class="bg-slate-900 hover:bg-slate-800 text-white font-bold px-6 py-3 rounded-xl">Save All Changes</button>
+      <span id="save-toast" class="hidden ml-3 text-sm text-emerald-600 font-semibold">Saved! Refresh live site to view.</span>
+    </div>
+
+    <!-- Leads & Applications -->
+    <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 space-y-4">
+      <div class="flex items-center justify-between">
+        <h2 class="font-bold text-lg">3. Incoming Customer Leads &amp; Job Applications</h2>
+        <button id="clear-leads-btn" class="text-xs text-red-600 hover:underline font-semibold">Clear All</button>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm text-left">
+          <thead class="bg-slate-50 text-xs uppercase text-slate-500">
+            <tr><th class="p-3">Date</th><th class="p-3">Type</th><th class="p-3">Name</th><th class="p-3">Contact</th><th class="p-3">Details</th></tr>
+          </thead>
+          <tbody id="leads-tbody" class="divide-y"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script id="default-config" type="application/json">{"tagline": "Elevating Dubai spaces through exquisite design.", "hero_headline": "Transforming Dubai Interiors With Visionary 2D And 3D Concepts", "hero_subtext": "We craft bespoke residential and commercial environments tailored to the sophisticated tastes of Dubai. Experience seamless project execution from initial concept to final installation.", "about_headline": "Why Dubai Homeowners & Businesses Trust Us", "about_text": "At Nazq Design, we combine uncompromising craftsmanship with rigorous project reliability to bring your vision to life. Every phase of our process is anchored in transparent pricing and open communication, ensuring absolute peace of mind. We take pride in delivering exceptional interior transformations that elevate everyday living across Dubai.", "primary_color": "#0f172a", "accent_color": "#d97706", "stats": [{"value": "12+", "label": "Years Experience"}, {"value": "1,400+", "label": "Projects Completed"}, {"value": "4.9\u2605", "label": "Client Rating"}], "estimator_title": "Interactive Instant Quote Estimator", "estimator_base_price": 120, "estimator_unit_label": "Project Scope / Size (1\u201310)", "estimator_addons": [{"label": "Same-Day Priority Service", "price": 75}, {"label": "Extended 2-Year Warranty", "price": 60}, {"label": "Full Inspection & Report", "price": 45}], "services": [{"title": "Residential Concept Design", "category": "Core", "price": "$149", "description": "Comprehensive layout planning and mood boards tailored for modern Dubai living. We capture your personal style to create functional, luxurious home spaces."}, {"title": "Commercial Interior 2D/3D", "category": "Core", "price": "$299", "description": "Detailed floor plans and immersive 3D renderings for offices, retail stores, and hospitality venues. Maximize your brand impact with professional spatial design."}, {"title": "Turnkey Fit-Out Collaboration", "category": "Premium", "price": "$499", "description": "End-to-end management of materials, contractor coordination, and site supervision. We ensure your design comes to life precisely as envisioned."}, {"title": "Custom Furniture & Joinery", "category": "Specialty", "price": "Free Quote", "description": "Bespoke furniture design and millwork engineered for optimum fit and elegance. Crafted by master artisans using premium materials suited for the region."}], "portfolio": [{"title": "Downtown Dubai Penthouse", "category": "Residential", "image": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80"}, {"title": "DIFC Corporate Lounge", "category": "Commercial", "image": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=80"}, {"title": "Palm Jumeirah Villa", "category": "Featured", "image": "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=80"}, {"title": "Dubai Marina Boutique", "category": "Custom", "image": "https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?auto=format&fit=crop&w=900&q=80"}], "blogs": [{"title": "Maximizing Natural Light in Dubai Apartments", "date": "Dec 2026", "read_time": "4 min read", "image": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80", "summary": "Discover clever design tricks to brighten your urban residence without sacrificing privacy.", "body": "Living in Dubai offers stunning skyline views, but managing intense sunlight requires strategic interior planning. By utilizing sheer window treatments, reflective surfaces, and intelligent furniture placement, you can bounce natural light deep into your living spaces. This approach not only makes rooms feel larger but also reduces reliance on artificial lighting during peak daytime hours.\n\nMaterial selection plays a crucial role in light diffusion. Opting for light-toned marble, polished wood flooring, and minimalist glass partitions helps maintain an open, airy atmosphere. Dark, heavy drapery can make even a spacious apartment feel confined, whereas layered neutrals create a breezy coastal ambiance reminiscent of Dubai's pristine shores.\n\nFinally, mirror placement can completely alter a room's geometry. Positioning large mirrors opposite windows acts as a secondary light source, effectively doubling the perceived brightness of the room. Our design team frequently employs these techniques to turn standard high-rise apartments into luminous, welcoming sanctuaries."}, {"title": "Contemporary Office Design Trends in DIFC", "date": "Nov 2026", "read_time": "5 min read", "image": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=80", "summary": "Explore how modern workspaces in Dubai are shifting toward flexibility, wellness, and biophilic elements.", "body": "The modern Dubai workplace is no longer defined by rigid cubicles and sterile conference rooms. Forward-thinking companies in districts like DIFC are prioritizing employee well-being through flexible layouts, ergonomic furnishings, and integrated biophilic design. Bringing living greenery indoors significantly boosts productivity and reduces workplace stress.\n\nAcoustic privacy remains a top priority in open-plan offices. Utilizing upholstered acoustic panels, quiet zones, and architectural screening allows teams to collaborate freely without disturbing neighboring desks. Smart spatial zoning ensures that high-energy brainstorming areas are separated from heads-down focused workspaces.\n\nLighting automation also plays a transformative role in corporate environments. Implementing tunable white lighting that mimics natural circadian rhythms helps keep employees energized throughout the long workday. At Nazq Design, we integrate these innovations seamlessly into every commercial proposal we deliver."}, {"title": "Choosing the Right Color Palette for Luxury Villas", "date": "Oct 2026", "read_time": "3 min read", "image": "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=80", "summary": "A comprehensive guide to selecting sophisticated, timeless color tones for high-end residential properties.", "body": "When designing a luxury villa in Dubai, the foundation of your aesthetic relies heavily on the chosen color palette. Neutral backdrops featuring warm beige, soft taupe, and alabaster white provide a versatile canvas that complements the bright regional sunlight. These tones create an immediate sense of calm and expansive space.\n\nAccents should be introduced deliberately through statement furniture, textured wall finishes, or curated artwork. Rich jewel tones like emerald green, sapphire blue, or brushed brass fixtures add a layer of understated opulence. The key is balance, ensuring that contrasting elements enhance rather than overwhelm the architectural features.\n\nLighting temperature significantly impacts how colors appear in your home. Warm LED lighting brings out golden undertones in wooden accents and natural stones, while cooler options can make contemporary spaces feel stark. Consulting with an experienced interior designer ensures your palette remains harmonious from dawn until dusk."}], "careers": [{"role": "Senior Interior Design Studio Specialist", "type": "Full-Time", "location": "Dubai", "pay": "$28\u2013$42/hr", "summary": "Lead high-end residential and commercial projects from conceptual 3D rendering to final execution."}, {"role": "Client Coordinator & Estimator", "type": "Full-Time / Hybrid", "location": "Dubai", "pay": "$22\u2013$30/hr", "summary": "Manage client consultations, prepare accurate project scopes, and oversee scheduling workflows."}], "testimonials": [{"author": "Sarah M.", "role": "Dubai Resident", "quote": "Nazq Design completely transformed our Palm Jumeirah villa into a breathtaking modern masterpiece. Their attention to detail and professionalism exceeded every expectation."}, {"author": "David K.", "role": "Property Manager", "quote": "Working with Faris and his team on our commercial fit-out was an absolute pleasure. They delivered on schedule with absolute transparency and zero hidden costs."}, {"author": "Elena R.", "role": "Business Owner", "quote": "The 3D concepts gave us a crystal-clear vision of our office before a single wall was touched. Their creative expertise is unmatched in the Dubai market."}], "faqs": [{"q": "Do you offer upfront estimates before starting?", "a": "Yes, we provide transparent written quotes with zero hidden fees."}, {"q": "Are you licensed and insured in Dubai?", "a": "Fully licensed, bonded, and insured for both residential and commercial work."}, {"q": "How quickly can you schedule an appointment?", "a": "Most requests are scheduled within 24 hours, with same-day priority slots available."}], "business_name": "Nazq Design", "category": "Interior Design Studio", "phone": "+971 544757482", "email": "farisfarizi98@gmail.com", "address": "Dubai, UAE", "hero_image": "https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&w=1400&q=85", "about_image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=85"}</script>
+  <script src="app.js"></script>
+</body>
+</html>

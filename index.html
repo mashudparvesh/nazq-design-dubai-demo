@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nazq Design | Interior Design Studio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    h1, h2, h3, h4, .font-display { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .glass-nav { background: rgba(255,255,255,0.88); backdrop-filter: blur(14px); }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-amber-200">
+
+  <!-- Top Bar -->
+  <div class="bg-slate-950 text-slate-200 text-xs py-2 px-4 text-center flex flex-wrap items-center justify-center gap-4">
+    <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> Accepting New Clients in <span data-field="address">Dubai, UAE</span></span>
+    <span class="hidden sm:inline text-slate-600">|</span>
+    <a href="#booking" class="text-amber-400 font-semibold hover:underline">Get Instant Estimate &rarr;</a>
+  </div>
+
+  <!-- Sticky Navbar -->
+  <header class="sticky top-0 z-40 glass-nav border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#" class="font-display font-extrabold text-xl tracking-tight text-slate-900 flex items-center gap-2">
+        <span class="w-8 h-8 rounded-lg bg-slate-900 text-amber-400 flex items-center justify-center text-sm font-bold">★</span>
+        <span data-field="business_name">Nazq Design</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+        <a href="#services" class="hover:text-slate-900 transition">Services</a>
+        <a href="#estimator" class="hover:text-slate-900 transition">Estimator</a>
+        <a href="#portfolio" class="hover:text-slate-900 transition">Portfolio</a>
+        <a href="#blog" class="hover:text-slate-900 transition">Blog</a>
+        <a href="#careers" class="hover:text-slate-900 transition">Careers</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a data-href-tel="phone" href="tel:+971 544757482" class="hidden sm:inline-flex items-center gap-1.5 text-sm font-semibold text-slate-700 hover:text-slate-900">
+          <i data-lucide="phone" class="w-4 h-4 text-amber-600"></i>
+          <span data-field="phone">+971 544757482</span>
+        </a>
+        <a href="#booking" class="bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold px-4 py-2.5 rounded-xl shadow-sm transition">Book Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden bg-white pt-12 pb-20 lg:pt-20 lg:pb-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-6 space-y-6" data-aos="fade-up">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-xs font-semibold">
+          <i data-lucide="shield-check" class="w-4 h-4"></i>
+          <span data-field="tagline">Elevating Dubai spaces through exquisite design.</span>
+        </div>
+        <h1 data-field="hero_headline" class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 leading-[1.08] tracking-tight">
+          Transforming Dubai Interiors With Visionary 2D And 3D Concepts
+        </h1>
+        <p data-field="hero_subtext" class="text-lg text-slate-600 leading-relaxed max-w-xl">
+          We craft bespoke residential and commercial environments tailored to the sophisticated tastes of Dubai. Experience seamless project execution from initial concept to final installation.
+        </p>
+        <div class="flex flex-wrap gap-4 pt-2">
+          <a href="#booking" class="bg-amber-600 hover:bg-amber-500 text-white font-semibold px-7 py-3.5 rounded-xl shadow-lg shadow-amber-600/20 transition inline-flex items-center gap-2">
+            Request Free Quote <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+          <a href="#estimator" class="bg-slate-100 hover:bg-slate-200 text-slate-900 font-semibold px-7 py-3.5 rounded-xl transition">
+            Try Price Calculator
+          </a>
+        </div>
+        <div id="stats-row" class="grid grid-cols-3 gap-6 pt-6 border-t border-slate-100"></div>
+      </div>
+      <div class="lg:col-span-6 relative" data-aos="zoom-in" data-aos-delay="100">
+        <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-200 aspect-[4/3]">
+          <img id="hero-img" src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&w=1400&q=85" alt="Nazq Design" class="w-full h-full object-cover" />
+        </div>
+        <div class="hidden sm:flex absolute -bottom-6 -left-6 bg-white p-4 rounded-2xl shadow-xl border border-slate-100 items-center gap-3">
+          <div class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center"><i data-lucide="check-circle-2" class="w-6 h-6"></i></div>
+          <div>
+            <p class="text-xs text-slate-500 font-medium">Verified Local Pro</p>
+            <p class="text-sm font-bold text-slate-900">100% Satisfaction Guarantee</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-5" data-aos="fade-right">
+        <img id="about-img" src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=85" alt="About" class="rounded-3xl shadow-xl w-full aspect-[4/3] object-cover" />
+      </div>
+      <div class="lg:col-span-7 space-y-5" data-aos="fade-left">
+        <span class="text-amber-600 font-bold text-xs uppercase tracking-widest">About Our Team</span>
+        <h2 data-field="about_headline" class="font-display text-3xl sm:text-4xl font-bold text-slate-900">Why Dubai Homeowners & Businesses Trust Us</h2>
+        <p data-field="about_text" class="text-slate-600 text-lg leading-relaxed">At Nazq Design, we combine uncompromising craftsmanship with rigorous project reliability to bring your vision to life. Every phase of our process is anchored in transparent pricing and open communication, ensuring absolute peace of mind. We take pride in delivering exceptional interior transformations that elevate everyday living across Dubai.</p>
+        <div class="grid sm:grid-cols-2 gap-4 pt-2">
+          <div class="bg-white p-4 rounded-2xl border border-slate-200/80 flex items-start gap-3">
+            <i data-lucide="clock" class="w-5 h-5 text-amber-600 mt-0.5"></i>
+            <div><h4 class="font-bold text-sm">On-Time Arrival</h4><p class="text-xs text-slate-500">Live updates before we arrive.</p></div>
+          </div>
+          <div class="bg-white p-4 rounded-2xl border border-slate-200/80 flex items-start gap-3">
+            <i data-lucide="badge-dollar-sign" class="w-5 h-5 text-amber-600 mt-0.5"></i>
+            <div><h4 class="font-bold text-sm">Upfront Pricing</h4><p class="text-xs text-slate-500">Clear written quotes, zero surprises.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4" data-aos="fade-up">
+        <div>
+          <span class="text-amber-600 font-bold text-xs uppercase tracking-widest">What We Do</span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-slate-900 mt-1">Tailored Solutions &amp; Pricing</h2>
+        </div>
+        <div id="service-filters" class="flex flex-wrap gap-2"></div>
+      </div>
+      <div id="services-grid" class="grid md:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- Interactive Quote Estimator -->
+  <section id="estimator" class="py-20 bg-slate-900 text-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6" data-aos="fade-up">
+      <div class="text-center mb-10">
+        <span class="text-amber-400 font-bold text-xs uppercase tracking-widest">Instant Transparency</span>
+        <h2 data-field="estimator_title" class="font-display text-3xl sm:text-4xl font-bold mt-2">Interactive Instant Quote Estimator</h2>
+      </div>
+      <div class="bg-slate-800/80 border border-slate-700 rounded-3xl p-6 sm:p-10 space-y-6">
+        <div>
+          <div class="flex justify-between text-sm font-medium mb-2">
+            <span data-field="estimator_unit_label">Project Scope / Size (1–10)</span>
+            <span id="est-scope-val" class="text-amber-400 font-bold">3</span>
+          </div>
+          <input id="est-scope" type="range" min="1" max="10" value="3" class="w-full accent-amber-500 cursor-pointer" />
+        </div>
+        <div id="est-addons" class="grid sm:grid-cols-3 gap-3"></div>
+        <div class="pt-6 border-t border-slate-700 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div>
+            <p class="text-xs text-slate-400 uppercase tracking-wider">Estimated Range</p>
+            <p id="est-total" class="font-display text-3xl font-extrabold text-amber-400">$0 – $0</p>
+          </div>
+          <a href="#booking" id="lock-est-btn" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-6 py-3 rounded-xl transition">Lock In This Estimate</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio / Gallery -->
+  <section id="portfolio" class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12" data-aos="fade-up">
+        <span class="text-amber-600 font-bold text-xs uppercase tracking-widest">Our Craft</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-slate-900 mt-1">Portfolio &amp; Recent Gallery</h2>
+      </div>
+      <div id="portfolio-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-display text-3xl font-bold text-center text-slate-900 mb-12" data-aos="fade-up">Client Reviews</h2>
+      <div id="testimonials-grid" class="grid md:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- Blog & Tips -->
+  <section id="blog" class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-12" data-aos="fade-up">
+        <span class="text-amber-600 font-bold text-xs uppercase tracking-widest">Insights &amp; Guides</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-slate-900 mt-1">Latest From Our Blog</h2>
+      </div>
+      <div id="blog-grid" class="grid md:grid-cols-3 gap-8"></div>
+    </div>
+  </section>
+
+  <!-- Careers -->
+  <section id="careers" class="py-20 bg-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-12" data-aos="fade-up">
+        <span class="text-amber-600 font-bold text-xs uppercase tracking-widest">Careers</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-slate-900 mt-1">Join Our Growing Team</h2>
+      </div>
+      <div id="careers-list" class="space-y-4"></div>
+    </div>
+  </section>
+
+  <!-- FAQ & Booking + Map -->
+  <section id="booking" class="py-20 bg-slate-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12">
+      <div class="lg:col-span-5 space-y-6" data-aos="fade-right">
+        <h2 class="font-display text-3xl font-bold">Frequently Asked Questions</h2>
+        <div id="faq-list" class="space-y-3"></div>
+        <div class="rounded-2xl overflow-hidden border border-slate-700 h-56 mt-6">
+          <iframe title="Location Map" class="w-full h-full border-0" loading="lazy" src="https://maps.google.com/maps?q=Dubai,+UAE&output=embed"></iframe>
+        </div>
+      </div>
+      <div class="lg:col-span-7 bg-white text-slate-900 rounded-3xl p-8 sm:p-10 shadow-2xl" data-aos="fade-left">
+        <h3 class="font-display text-2xl font-bold mb-2">Book Your Appointment or Quote</h3>
+        <p class="text-sm text-slate-500 mb-6">Fast response guaranteed. We'll confirm your slot shortly.</p>
+        <form id="lead-form" class="space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <input id="lead-name" required placeholder="Your Full Name" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-amber-500" />
+            <input id="lead-phone" required placeholder="Phone Number" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-amber-500" />
+          </div>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <input id="lead-email" type="email" required placeholder="Email Address" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-amber-500" />
+            <input id="lead-service" placeholder="Service Needed" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-amber-500" />
+          </div>
+          <textarea id="lead-details" rows="3" placeholder="Tell us about your project or preferred date..." class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-amber-500"></textarea>
+          <button type="submit" class="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold py-3.5 rounded-xl transition">Submit Request</button>
+          <div id="lead-success" class="hidden p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm font-medium">
+            Thank you! Your request has been received and logged in our system.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-400 py-10 text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <span class="font-bold text-white" data-field="business_name">Nazq Design</span> &bull; <span data-field="address">Dubai, UAE</span>
+      </div>
+      <a href="admin.html" class="text-amber-400 hover:underline font-medium">Owner Admin Panel &rarr;</a>
+    </div>
+  </footer>
+
+  <!-- Blog / Career / Lightbox Modal -->
+  <div id="modal-overlay" class="fixed inset-0 z-50 bg-slate-950/75 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[85vh] overflow-y-auto p-6 sm:p-8 relative shadow-2xl">
+      <button id="modal-close" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center font-bold">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script id="default-config" type="application/json">{"tagline": "Elevating Dubai spaces through exquisite design.", "hero_headline": "Transforming Dubai Interiors With Visionary 2D And 3D Concepts", "hero_subtext": "We craft bespoke residential and commercial environments tailored to the sophisticated tastes of Dubai. Experience seamless project execution from initial concept to final installation.", "about_headline": "Why Dubai Homeowners & Businesses Trust Us", "about_text": "At Nazq Design, we combine uncompromising craftsmanship with rigorous project reliability to bring your vision to life. Every phase of our process is anchored in transparent pricing and open communication, ensuring absolute peace of mind. We take pride in delivering exceptional interior transformations that elevate everyday living across Dubai.", "primary_color": "#0f172a", "accent_color": "#d97706", "stats": [{"value": "12+", "label": "Years Experience"}, {"value": "1,400+", "label": "Projects Completed"}, {"value": "4.9\u2605", "label": "Client Rating"}], "estimator_title": "Interactive Instant Quote Estimator", "estimator_base_price": 120, "estimator_unit_label": "Project Scope / Size (1\u201310)", "estimator_addons": [{"label": "Same-Day Priority Service", "price": 75}, {"label": "Extended 2-Year Warranty", "price": 60}, {"label": "Full Inspection & Report", "price": 45}], "services": [{"title": "Residential Concept Design", "category": "Core", "price": "$149", "description": "Comprehensive layout planning and mood boards tailored for modern Dubai living. We capture your personal style to create functional, luxurious home spaces."}, {"title": "Commercial Interior 2D/3D", "category": "Core", "price": "$299", "description": "Detailed floor plans and immersive 3D renderings for offices, retail stores, and hospitality venues. Maximize your brand impact with professional spatial design."}, {"title": "Turnkey Fit-Out Collaboration", "category": "Premium", "price": "$499", "description": "End-to-end management of materials, contractor coordination, and site supervision. We ensure your design comes to life precisely as envisioned."}, {"title": "Custom Furniture & Joinery", "category": "Specialty", "price": "Free Quote", "description": "Bespoke furniture design and millwork engineered for optimum fit and elegance. Crafted by master artisans using premium materials suited for the region."}], "portfolio": [{"title": "Downtown Dubai Penthouse", "category": "Residential", "image": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80"}, {"title": "DIFC Corporate Lounge", "category": "Commercial", "image": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=80"}, {"title": "Palm Jumeirah Villa", "category": "Featured", "image": "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=80"}, {"title": "Dubai Marina Boutique", "category": "Custom", "image": "https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?auto=format&fit=crop&w=900&q=80"}], "blogs": [{"title": "Maximizing Natural Light in Dubai Apartments", "date": "Dec 2026", "read_time": "4 min read", "image": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80", "summary": "Discover clever design tricks to brighten your urban residence without sacrificing privacy.", "body": "Living in Dubai offers stunning skyline views, but managing intense sunlight requires strategic interior planning. By utilizing sheer window treatments, reflective surfaces, and intelligent furniture placement, you can bounce natural light deep into your living spaces. This approach not only makes rooms feel larger but also reduces reliance on artificial lighting during peak daytime hours.\n\nMaterial selection plays a crucial role in light diffusion. Opting for light-toned marble, polished wood flooring, and minimalist glass partitions helps maintain an open, airy atmosphere. Dark, heavy drapery can make even a spacious apartment feel confined, whereas layered neutrals create a breezy coastal ambiance reminiscent of Dubai's pristine shores.\n\nFinally, mirror placement can completely alter a room's geometry. Positioning large mirrors opposite windows acts as a secondary light source, effectively doubling the perceived brightness of the room. Our design team frequently employs these techniques to turn standard high-rise apartments into luminous, welcoming sanctuaries."}, {"title": "Contemporary Office Design Trends in DIFC", "date": "Nov 2026", "read_time": "5 min read", "image": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=80", "summary": "Explore how modern workspaces in Dubai are shifting toward flexibility, wellness, and biophilic elements.", "body": "The modern Dubai workplace is no longer defined by rigid cubicles and sterile conference rooms. Forward-thinking companies in districts like DIFC are prioritizing employee well-being through flexible layouts, ergonomic furnishings, and integrated biophilic design. Bringing living greenery indoors significantly boosts productivity and reduces workplace stress.\n\nAcoustic privacy remains a top priority in open-plan offices. Utilizing upholstered acoustic panels, quiet zones, and architectural screening allows teams to collaborate freely without disturbing neighboring desks. Smart spatial zoning ensures that high-energy brainstorming areas are separated from heads-down focused workspaces.\n\nLighting automation also plays a transformative role in corporate environments. Implementing tunable white lighting that mimics natural circadian rhythms helps keep employees energized throughout the long workday. At Nazq Design, we integrate these innovations seamlessly into every commercial proposal we deliver."}, {"title": "Choosing the Right Color Palette for Luxury Villas", "date": "Oct 2026", "read_time": "3 min read", "image": "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=80", "summary": "A comprehensive guide to selecting sophisticated, timeless color tones for high-end residential properties.", "body": "When designing a luxury villa in Dubai, the foundation of your aesthetic relies heavily on the chosen color palette. Neutral backdrops featuring warm beige, soft taupe, and alabaster white provide a versatile canvas that complements the bright regional sunlight. These tones create an immediate sense of calm and expansive space.\n\nAccents should be introduced deliberately through statement furniture, textured wall finishes, or curated artwork. Rich jewel tones like emerald green, sapphire blue, or brushed brass fixtures add a layer of understated opulence. The key is balance, ensuring that contrasting elements enhance rather than overwhelm the architectural features.\n\nLighting temperature significantly impacts how colors appear in your home. Warm LED lighting brings out golden undertones in wooden accents and natural stones, while cooler options can make contemporary spaces feel stark. Consulting with an experienced interior designer ensures your palette remains harmonious from dawn until dusk."}], "careers": [{"role": "Senior Interior Design Studio Specialist", "type": "Full-Time", "location": "Dubai", "pay": "$28\u2013$42/hr", "summary": "Lead high-end residential and commercial projects from conceptual 3D rendering to final execution."}, {"role": "Client Coordinator & Estimator", "type": "Full-Time / Hybrid", "location": "Dubai", "pay": "$22\u2013$30/hr", "summary": "Manage client consultations, prepare accurate project scopes, and oversee scheduling workflows."}], "testimonials": [{"author": "Sarah M.", "role": "Dubai Resident", "quote": "Nazq Design completely transformed our Palm Jumeirah villa into a breathtaking modern masterpiece. Their attention to detail and professionalism exceeded every expectation."}, {"author": "David K.", "role": "Property Manager", "quote": "Working with Faris and his team on our commercial fit-out was an absolute pleasure. They delivered on schedule with absolute transparency and zero hidden costs."}, {"author": "Elena R.", "role": "Business Owner", "quote": "The 3D concepts gave us a crystal-clear vision of our office before a single wall was touched. Their creative expertise is unmatched in the Dubai market."}], "faqs": [{"q": "Do you offer upfront estimates before starting?", "a": "Yes, we provide transparent written quotes with zero hidden fees."}, {"q": "Are you licensed and insured in Dubai?", "a": "Fully licensed, bonded, and insured for both residential and commercial work."}, {"q": "How quickly can you schedule an appointment?", "a": "Most requests are scheduled within 24 hours, with same-day priority slots available."}], "business_name": "Nazq Design", "category": "Interior Design Studio", "phone": "+971 544757482", "email": "farisfarizi98@gmail.com", "address": "Dubai, UAE", "hero_image": "https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&w=1400&q=85", "about_image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=85"}</script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

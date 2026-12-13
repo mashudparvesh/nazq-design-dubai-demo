@@ -1,0 +1,168 @@
+{
+  "tagline": "Elevating Dubai spaces through exquisite design.",
+  "hero_headline": "Transforming Dubai Interiors With Visionary 2D And 3D Concepts",
+  "hero_subtext": "We craft bespoke residential and commercial environments tailored to the sophisticated tastes of Dubai. Experience seamless project execution from initial concept to final installation.",
+  "about_headline": "Why Dubai Homeowners & Businesses Trust Us",
+  "about_text": "At Nazq Design, we combine uncompromising craftsmanship with rigorous project reliability to bring your vision to life. Every phase of our process is anchored in transparent pricing and open communication, ensuring absolute peace of mind. We take pride in delivering exceptional interior transformations that elevate everyday living across Dubai.",
+  "primary_color": "#0f172a",
+  "accent_color": "#d97706",
+  "stats": [
+    {
+      "value": "12+",
+      "label": "Years Experience"
+    },
+    {
+      "value": "1,400+",
+      "label": "Projects Completed"
+    },
+    {
+      "value": "4.9\u2605",
+      "label": "Client Rating"
+    }
+  ],
+  "estimator_title": "Interactive Instant Quote Estimator",
+  "estimator_base_price": 120,
+  "estimator_unit_label": "Project Scope / Size (1\u201310)",
+  "estimator_addons": [
+    {
+      "label": "Same-Day Priority Service",
+      "price": 75
+    },
+    {
+      "label": "Extended 2-Year Warranty",
+      "price": 60
+    },
+    {
+      "label": "Full Inspection & Report",
+      "price": 45
+    }
+  ],
+  "services": [
+    {
+      "title": "Residential Concept Design",
+      "category": "Core",
+      "price": "$149",
+      "description": "Comprehensive layout planning and mood boards tailored for modern Dubai living. We capture your personal style to create functional, luxurious home spaces."
+    },
+    {
+      "title": "Commercial Interior 2D/3D",
+      "category": "Core",
+      "price": "$299",
+      "description": "Detailed floor plans and immersive 3D renderings for offices, retail stores, and hospitality venues. Maximize your brand impact with professional spatial design."
+    },
+    {
+      "title": "Turnkey Fit-Out Collaboration",
+      "category": "Premium",
+      "price": "$499",
+      "description": "End-to-end management of materials, contractor coordination, and site supervision. We ensure your design comes to life precisely as envisioned."
+    },
+    {
+      "title": "Custom Furniture & Joinery",
+      "category": "Specialty",
+      "price": "Free Quote",
+      "description": "Bespoke furniture design and millwork engineered for optimum fit and elegance. Crafted by master artisans using premium materials suited for the region."
+    }
+  ],
+  "portfolio": [
+    {
+      "title": "Downtown Dubai Penthouse",
+      "category": "Residential",
+      "image": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "title": "DIFC Corporate Lounge",
+      "category": "Commercial",
+      "image": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "title": "Palm Jumeirah Villa",
+      "category": "Featured",
+      "image": "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=80"
+    },
+    {
+      "title": "Dubai Marina Boutique",
+      "category": "Custom",
+      "image": "https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?auto=format&fit=crop&w=900&q=80"
+    }
+  ],
+  "blogs": [
+    {
+      "title": "Maximizing Natural Light in Dubai Apartments",
+      "date": "Dec 2026",
+      "read_time": "4 min read",
+      "image": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80",
+      "summary": "Discover clever design tricks to brighten your urban residence without sacrificing privacy.",
+      "body": "Living in Dubai offers stunning skyline views, but managing intense sunlight requires strategic interior planning. By utilizing sheer window treatments, reflective surfaces, and intelligent furniture placement, you can bounce natural light deep into your living spaces. This approach not only makes rooms feel larger but also reduces reliance on artificial lighting during peak daytime hours.\n\nMaterial selection plays a crucial role in light diffusion. Opting for light-toned marble, polished wood flooring, and minimalist glass partitions helps maintain an open, airy atmosphere. Dark, heavy drapery can make even a spacious apartment feel confined, whereas layered neutrals create a breezy coastal ambiance reminiscent of Dubai's pristine shores.\n\nFinally, mirror placement can completely alter a room's geometry. Positioning large mirrors opposite windows acts as a secondary light source, effectively doubling the perceived brightness of the room. Our design team frequently employs these techniques to turn standard high-rise apartments into luminous, welcoming sanctuaries."
+    },
+    {
+      "title": "Contemporary Office Design Trends in DIFC",
+      "date": "Nov 2026",
+      "read_time": "5 min read",
+      "image": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=80",
+      "summary": "Explore how modern workspaces in Dubai are shifting toward flexibility, wellness, and biophilic elements.",
+      "body": "The modern Dubai workplace is no longer defined by rigid cubicles and sterile conference rooms. Forward-thinking companies in districts like DIFC are prioritizing employee well-being through flexible layouts, ergonomic furnishings, and integrated biophilic design. Bringing living greenery indoors significantly boosts productivity and reduces workplace stress.\n\nAcoustic privacy remains a top priority in open-plan offices. Utilizing upholstered acoustic panels, quiet zones, and architectural screening allows teams to collaborate freely without disturbing neighboring desks. Smart spatial zoning ensures that high-energy brainstorming areas are separated from heads-down focused workspaces.\n\nLighting automation also plays a transformative role in corporate environments. Implementing tunable white lighting that mimics natural circadian rhythms helps keep employees energized throughout the long workday. At Nazq Design, we integrate these innovations seamlessly into every commercial proposal we deliver."
+    },
+    {
+      "title": "Choosing the Right Color Palette for Luxury Villas",
+      "date": "Oct 2026",
+      "read_time": "3 min read",
+      "image": "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=80",
+      "summary": "A comprehensive guide to selecting sophisticated, timeless color tones for high-end residential properties.",
+      "body": "When designing a luxury villa in Dubai, the foundation of your aesthetic relies heavily on the chosen color palette. Neutral backdrops featuring warm beige, soft taupe, and alabaster white provide a versatile canvas that complements the bright regional sunlight. These tones create an immediate sense of calm and expansive space.\n\nAccents should be introduced deliberately through statement furniture, textured wall finishes, or curated artwork. Rich jewel tones like emerald green, sapphire blue, or brushed brass fixtures add a layer of understated opulence. The key is balance, ensuring that contrasting elements enhance rather than overwhelm the architectural features.\n\nLighting temperature significantly impacts how colors appear in your home. Warm LED lighting brings out golden undertones in wooden accents and natural stones, while cooler options can make contemporary spaces feel stark. Consulting with an experienced interior designer ensures your palette remains harmonious from dawn until dusk."
+    }
+  ],
+  "careers": [
+    {
+      "role": "Senior Interior Design Studio Specialist",
+      "type": "Full-Time",
+      "location": "Dubai",
+      "pay": "$28\u2013$42/hr",
+      "summary": "Lead high-end residential and commercial projects from conceptual 3D rendering to final execution."
+    },
+    {
+      "role": "Client Coordinator & Estimator",
+      "type": "Full-Time / Hybrid",
+      "location": "Dubai",
+      "pay": "$22\u2013$30/hr",
+      "summary": "Manage client consultations, prepare accurate project scopes, and oversee scheduling workflows."
+    }
+  ],
+  "testimonials": [
+    {
+      "author": "Sarah M.",
+      "role": "Dubai Resident",
+      "quote": "Nazq Design completely transformed our Palm Jumeirah villa into a breathtaking modern masterpiece. Their attention to detail and professionalism exceeded every expectation."
+    },
+    {
+      "author": "David K.",
+      "role": "Property Manager",
+      "quote": "Working with Faris and his team on our commercial fit-out was an absolute pleasure. They delivered on schedule with absolute transparency and zero hidden costs."
+    },
+    {
+      "author": "Elena R.",
+      "role": "Business Owner",
+      "quote": "The 3D concepts gave us a crystal-clear vision of our office before a single wall was touched. Their creative expertise is unmatched in the Dubai market."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you offer upfront estimates before starting?",
+      "a": "Yes, we provide transparent written quotes with zero hidden fees."
+    },
+    {
+      "q": "Are you licensed and insured in Dubai?",
+      "a": "Fully licensed, bonded, and insured for both residential and commercial work."
+    },
+    {
+      "q": "How quickly can you schedule an appointment?",
+      "a": "Most requests are scheduled within 24 hours, with same-day priority slots available."
+    }
+  ],
+  "business_name": "Nazq Design",
+  "category": "Interior Design Studio",
+  "phone": "+971 544757482",
+  "email": "farisfarizi98@gmail.com",
+  "address": "Dubai, UAE",
+  "hero_image": "https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&w=1400&q=85",
+  "about_image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=85"
+}
